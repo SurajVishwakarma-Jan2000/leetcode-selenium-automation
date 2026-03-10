@@ -1,7 +1,7 @@
-[1773136647.404][INFO]: Starting ChromeDriver 146.0.7680.66 (8074df26380b9303d287ee8ae2abec0b73bef9d7-refs/branch-heads/7680@{#1899}) on port 30722
-[1773136647.404][INFO]: Please see https://chromedriver.chromium.org/security-considerations for suggestions on keeping ChromeDriver safe.
-[1773136647.406][INFO]: ChromeDriver was started successfully on port 30722
-[1773136647.449][INFO]: [99703203b20e8d1bafd95777e9c873ed] COMMAND InitSession {
+[1773137389.510][INFO]: Starting ChromeDriver 146.0.7680.66 (8074df26380b9303d287ee8ae2abec0b73bef9d7-refs/branch-heads/7680@{#1899}) on port 42051
+[1773137389.510][INFO]: Please see https://chromedriver.chromium.org/security-considerations for suggestions on keeping ChromeDriver safe.
+[1773137389.512][INFO]: ChromeDriver was started successfully on port 42051
+[1773137389.554][INFO]: [6f2915f34faf320a8d8f8eb7688144fa] COMMAND InitSession {
    "capabilities": {
       "firstMatch": [ {
          "browserName": "chrome",
@@ -16,60 +16,60 @@
       } ]
    }
 }
-[1773136647.449][INFO]: Browser search. Trying... /Users/surajvishwakarma/.cache/selenium/chromedriver/mac-arm64/146.0.7680.66/Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing
-[1773136647.449][INFO]: Browser search. Trying... /Users/surajvishwakarma/.cache/selenium/chromedriver/mac-arm64/146.0.7680.66/Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing
-[1773136647.449][INFO]: Browser search. Trying... /Users/surajvishwakarma/.cache/selenium/chromedriver/mac-arm64/146.0.7680.66/Google Chrome.app/Contents/MacOS/Google Chrome
-[1773136647.449][INFO]: Browser search. Trying... /Users/surajvishwakarma/.cache/selenium/chromedriver/mac-arm64/146.0.7680.66/Chromium.app/Contents/MacOS/Chromium
-[1773136647.449][INFO]: Browser search. Trying... /Users/surajvishwakarma/Applications/Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing
-[1773136647.449][INFO]: Browser search. Trying... /Applications/Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing
-[1773136647.449][INFO]: Browser search. Trying... /Library/Java/JavaVirtualMachines/temurin-17.jdk/Contents/Home/bin/Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing
-[1773136647.449][INFO]: Browser search. Trying... /Users/surajvishwakarma/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand/Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing
-[1773136647.449][INFO]: Browser search. Trying... /Users/surajvishwakarma/Library/Application Support/Code/User/globalStorage/github.copilot-chat/copilotCli/Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing
-[1773136647.449][INFO]: Browser search. Trying... /Library/Frameworks/Python.framework/Versions/3.13/bin/Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing
-[1773136647.449][INFO]: Browser search. Trying... /usr/local/bin/Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing
-[1773136647.449][INFO]: Browser search. Trying... /System/Cryptexes/App/usr/bin/Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing
-[1773136647.449][INFO]: Browser search. Trying... /usr/bin/Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing
-[1773136647.449][INFO]: Browser search. Trying... /bin/Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing
-[1773136647.449][INFO]: Browser search. Trying... /usr/sbin/Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing
-[1773136647.449][INFO]: Browser search. Trying... /sbin/Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing
-[1773136647.449][INFO]: Browser search. Trying... /var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing
-[1773136647.449][INFO]: Browser search. Trying... /var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing
-[1773136647.449][INFO]: Browser search. Trying... /var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing
-[1773136647.449][INFO]: Browser search. Trying... /opt/pmk/env/global/bin/Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing
-[1773136647.449][INFO]: Browser search. Trying... /opt/homebrew/bin/Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing
-[1773136647.449][INFO]: Browser search. Trying... /Users/surajvishwakarma/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand/Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing
-[1773136647.449][INFO]: Browser search. Trying... /Users/surajvishwakarma/Library/Application Support/Code/User/globalStorage/github.copilot-chat/copilotCli/Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing
-[1773136647.449][INFO]: Browser search. Trying... /Users/surajvishwakarma/.sdkman/candidates/gradle/current/bin/Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing
-[1773136647.449][INFO]: Browser search. Trying... /Library/Java/JavaVirtualMachines/temurin-17.jdk/Contents/Home/bin/Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing
-[1773136647.449][INFO]: Browser search. Trying... /Library/Frameworks/Python.framework/Versions/3.13/bin/Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing
-[1773136647.449][INFO]: Browser search. Trying... /Users/surajvishwakarma/.vscode/extensions/vscjava.vscode-java-debug-0.58.5/bundled/scripts/noConfigScripts/Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing
-[1773136647.449][INFO]: Browser search. Trying... /Users/surajvishwakarma/Applications/Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing
-[1773136647.449][INFO]: Browser search. Trying... /Applications/Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing
-[1773136647.449][INFO]: Browser search. Trying... /Library/Java/JavaVirtualMachines/temurin-17.jdk/Contents/Home/bin/Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing
-[1773136647.449][INFO]: Browser search. Trying... /Users/surajvishwakarma/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand/Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing
-[1773136647.449][INFO]: Browser search. Trying... /Users/surajvishwakarma/Library/Application Support/Code/User/globalStorage/github.copilot-chat/copilotCli/Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing
-[1773136647.449][INFO]: Browser search. Trying... /Library/Frameworks/Python.framework/Versions/3.13/bin/Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing
-[1773136647.449][INFO]: Browser search. Trying... /usr/local/bin/Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing
-[1773136647.449][INFO]: Browser search. Trying... /System/Cryptexes/App/usr/bin/Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing
-[1773136647.449][INFO]: Browser search. Trying... /usr/bin/Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing
-[1773136647.449][INFO]: Browser search. Trying... /bin/Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing
-[1773136647.449][INFO]: Browser search. Trying... /usr/sbin/Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing
-[1773136647.449][INFO]: Browser search. Trying... /sbin/Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing
-[1773136647.449][INFO]: Browser search. Trying... /var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing
-[1773136647.449][INFO]: Browser search. Trying... /var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing
-[1773136647.449][INFO]: Browser search. Trying... /var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing
-[1773136647.449][INFO]: Browser search. Trying... /opt/pmk/env/global/bin/Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing
-[1773136647.449][INFO]: Browser search. Trying... /opt/homebrew/bin/Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing
-[1773136647.449][INFO]: Browser search. Trying... /Users/surajvishwakarma/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand/Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing
-[1773136647.449][INFO]: Browser search. Trying... /Users/surajvishwakarma/Library/Application Support/Code/User/globalStorage/github.copilot-chat/copilotCli/Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing
-[1773136647.449][INFO]: Browser search. Trying... /Users/surajvishwakarma/.sdkman/candidates/gradle/current/bin/Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing
-[1773136647.449][INFO]: Browser search. Trying... /Library/Java/JavaVirtualMachines/temurin-17.jdk/Contents/Home/bin/Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing
-[1773136647.449][INFO]: Browser search. Trying... /Library/Frameworks/Python.framework/Versions/3.13/bin/Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing
-[1773136647.449][INFO]: Browser search. Trying... /Users/surajvishwakarma/.vscode/extensions/vscjava.vscode-java-debug-0.58.5/bundled/scripts/noConfigScripts/Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing
-[1773136647.449][INFO]: Browser search. Trying... /Users/surajvishwakarma/Applications/Google Chrome.app/Contents/MacOS/Google Chrome
-[1773136647.449][INFO]: Browser search. Trying... /Applications/Google Chrome.app/Contents/MacOS/Google Chrome
-[1773136647.449][INFO]: Browser search. Found at  /Applications/Google Chrome.app/Contents/MacOS/Google Chrome
-[1773136647.450][INFO]: Populating Preferences file: {
+[1773137389.554][INFO]: Browser search. Trying... /Users/surajvishwakarma/.cache/selenium/chromedriver/mac-arm64/146.0.7680.66/Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing
+[1773137389.554][INFO]: Browser search. Trying... /Users/surajvishwakarma/.cache/selenium/chromedriver/mac-arm64/146.0.7680.66/Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing
+[1773137389.554][INFO]: Browser search. Trying... /Users/surajvishwakarma/.cache/selenium/chromedriver/mac-arm64/146.0.7680.66/Google Chrome.app/Contents/MacOS/Google Chrome
+[1773137389.554][INFO]: Browser search. Trying... /Users/surajvishwakarma/.cache/selenium/chromedriver/mac-arm64/146.0.7680.66/Chromium.app/Contents/MacOS/Chromium
+[1773137389.555][INFO]: Browser search. Trying... /Users/surajvishwakarma/Applications/Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing
+[1773137389.555][INFO]: Browser search. Trying... /Applications/Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing
+[1773137389.555][INFO]: Browser search. Trying... /Library/Java/JavaVirtualMachines/temurin-17.jdk/Contents/Home/bin/Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing
+[1773137389.555][INFO]: Browser search. Trying... /Users/surajvishwakarma/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand/Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing
+[1773137389.555][INFO]: Browser search. Trying... /Users/surajvishwakarma/Library/Application Support/Code/User/globalStorage/github.copilot-chat/copilotCli/Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing
+[1773137389.555][INFO]: Browser search. Trying... /Library/Frameworks/Python.framework/Versions/3.13/bin/Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing
+[1773137389.555][INFO]: Browser search. Trying... /usr/local/bin/Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing
+[1773137389.555][INFO]: Browser search. Trying... /System/Cryptexes/App/usr/bin/Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing
+[1773137389.555][INFO]: Browser search. Trying... /usr/bin/Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing
+[1773137389.555][INFO]: Browser search. Trying... /bin/Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing
+[1773137389.555][INFO]: Browser search. Trying... /usr/sbin/Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing
+[1773137389.555][INFO]: Browser search. Trying... /sbin/Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing
+[1773137389.555][INFO]: Browser search. Trying... /var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing
+[1773137389.555][INFO]: Browser search. Trying... /var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing
+[1773137389.555][INFO]: Browser search. Trying... /var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing
+[1773137389.555][INFO]: Browser search. Trying... /opt/pmk/env/global/bin/Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing
+[1773137389.555][INFO]: Browser search. Trying... /opt/homebrew/bin/Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing
+[1773137389.555][INFO]: Browser search. Trying... /Users/surajvishwakarma/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand/Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing
+[1773137389.555][INFO]: Browser search. Trying... /Users/surajvishwakarma/Library/Application Support/Code/User/globalStorage/github.copilot-chat/copilotCli/Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing
+[1773137389.555][INFO]: Browser search. Trying... /Users/surajvishwakarma/.sdkman/candidates/gradle/current/bin/Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing
+[1773137389.555][INFO]: Browser search. Trying... /Library/Java/JavaVirtualMachines/temurin-17.jdk/Contents/Home/bin/Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing
+[1773137389.555][INFO]: Browser search. Trying... /Library/Frameworks/Python.framework/Versions/3.13/bin/Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing
+[1773137389.555][INFO]: Browser search. Trying... /Users/surajvishwakarma/.vscode/extensions/vscjava.vscode-java-debug-0.58.5/bundled/scripts/noConfigScripts/Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing
+[1773137389.555][INFO]: Browser search. Trying... /Users/surajvishwakarma/Applications/Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing
+[1773137389.555][INFO]: Browser search. Trying... /Applications/Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing
+[1773137389.555][INFO]: Browser search. Trying... /Library/Java/JavaVirtualMachines/temurin-17.jdk/Contents/Home/bin/Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing
+[1773137389.555][INFO]: Browser search. Trying... /Users/surajvishwakarma/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand/Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing
+[1773137389.555][INFO]: Browser search. Trying... /Users/surajvishwakarma/Library/Application Support/Code/User/globalStorage/github.copilot-chat/copilotCli/Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing
+[1773137389.555][INFO]: Browser search. Trying... /Library/Frameworks/Python.framework/Versions/3.13/bin/Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing
+[1773137389.555][INFO]: Browser search. Trying... /usr/local/bin/Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing
+[1773137389.555][INFO]: Browser search. Trying... /System/Cryptexes/App/usr/bin/Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing
+[1773137389.555][INFO]: Browser search. Trying... /usr/bin/Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing
+[1773137389.555][INFO]: Browser search. Trying... /bin/Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing
+[1773137389.555][INFO]: Browser search. Trying... /usr/sbin/Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing
+[1773137389.555][INFO]: Browser search. Trying... /sbin/Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing
+[1773137389.555][INFO]: Browser search. Trying... /var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing
+[1773137389.555][INFO]: Browser search. Trying... /var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing
+[1773137389.555][INFO]: Browser search. Trying... /var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing
+[1773137389.555][INFO]: Browser search. Trying... /opt/pmk/env/global/bin/Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing
+[1773137389.555][INFO]: Browser search. Trying... /opt/homebrew/bin/Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing
+[1773137389.555][INFO]: Browser search. Trying... /Users/surajvishwakarma/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand/Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing
+[1773137389.555][INFO]: Browser search. Trying... /Users/surajvishwakarma/Library/Application Support/Code/User/globalStorage/github.copilot-chat/copilotCli/Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing
+[1773137389.555][INFO]: Browser search. Trying... /Users/surajvishwakarma/.sdkman/candidates/gradle/current/bin/Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing
+[1773137389.555][INFO]: Browser search. Trying... /Library/Java/JavaVirtualMachines/temurin-17.jdk/Contents/Home/bin/Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing
+[1773137389.555][INFO]: Browser search. Trying... /Library/Frameworks/Python.framework/Versions/3.13/bin/Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing
+[1773137389.555][INFO]: Browser search. Trying... /Users/surajvishwakarma/.vscode/extensions/vscjava.vscode-java-debug-0.58.5/bundled/scripts/noConfigScripts/Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing
+[1773137389.555][INFO]: Browser search. Trying... /Users/surajvishwakarma/Applications/Google Chrome.app/Contents/MacOS/Google Chrome
+[1773137389.555][INFO]: Browser search. Trying... /Applications/Google Chrome.app/Contents/MacOS/Google Chrome
+[1773137389.555][INFO]: Browser search. Found at  /Applications/Google Chrome.app/Contents/MacOS/Google Chrome
+[1773137389.555][INFO]: Populating Preferences file: {
    "alternate_error_pages": {
       "enabled": false
    },
@@ -122,7 +122,7 @@
       "enabled": false
    }
 }
-[1773136647.450][INFO]: Populating Local State file: {
+[1773137389.556][INFO]: Populating Local State file: {
    "background_mode": {
       "enabled": false
    },
@@ -132,24 +132,24 @@
       }
    }
 }
-[1773136647.450][INFO]: ChromeDriver supports communication with Chrome via pipes. This is more reliable and more secure.
-[1773136647.450][INFO]: Use the --remote-debugging-pipe Chrome switch instead of the default --remote-debugging-port to enable this communication mode.
-[1773136647.450][INFO]: Launching chrome: /Applications/Google Chrome.app/Contents/MacOS/Google Chrome --allow-pre-commit-input --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-client-side-phishing-detection --disable-default-apps --disable-features=IgnoreDuplicateNavs,Prewarm --disable-hang-monitor --disable-popup-blocking --disable-prompt-on-repost --disable-sync --enable-automation --enable-logging --log-level=0 --no-first-run --no-service-autorun --password-store=basic --remote-debugging-port=0 --test-type=webdriver --use-mock-keychain --user-data-dir=/var/folders/sy/4n9gvjcj2nl7lhgsh4c4mwsw0000gn/T/org.chromium.Chromium.scoped_dir.dzGfSz data:,
-[1773136648.330][INFO]: resolved localhost to ["::1","127.0.0.1"]
-[1773136648.352][INFO]: [99703203b20e8d1bafd95777e9c873ed] RESPONSE InitSession {
+[1773137389.556][INFO]: ChromeDriver supports communication with Chrome via pipes. This is more reliable and more secure.
+[1773137389.556][INFO]: Use the --remote-debugging-pipe Chrome switch instead of the default --remote-debugging-port to enable this communication mode.
+[1773137389.556][INFO]: Launching chrome: /Applications/Google Chrome.app/Contents/MacOS/Google Chrome --allow-pre-commit-input --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-client-side-phishing-detection --disable-default-apps --disable-features=IgnoreDuplicateNavs,Prewarm --disable-hang-monitor --disable-popup-blocking --disable-prompt-on-repost --disable-sync --enable-automation --enable-logging --log-level=0 --no-first-run --no-service-autorun --password-store=basic --remote-debugging-port=0 --test-type=webdriver --use-mock-keychain --user-data-dir=/var/folders/sy/4n9gvjcj2nl7lhgsh4c4mwsw0000gn/T/org.chromium.Chromium.scoped_dir.hD4eeC data:,
+[1773137390.142][INFO]: resolved localhost to ["::1","127.0.0.1"]
+[1773137390.144][INFO]: [6f2915f34faf320a8d8f8eb7688144fa] RESPONSE InitSession {
    "capabilities": {
       "acceptInsecureCerts": false,
       "browserName": "chrome",
       "browserVersion": "146.0.7680.66",
       "chrome": {
          "chromedriverVersion": "146.0.7680.66 (8074df26380b9303d287ee8ae2abec0b73bef9d7-refs/branch-heads/7680@{#1899})",
-         "userDataDir": "/var/folders/sy/4n9gvjcj2nl7lhgsh4c4mwsw0000gn/T/org.chromium.Chromium.scoped_dir.dzGfSz"
+         "userDataDir": "/var/folders/sy/4n9gvjcj2nl7lhgsh4c4mwsw0000gn/T/org.chromium.Chromium.scoped_dir.hD4eeC"
       },
       "fedcm:accounts": true,
       "goog:chromeOptions": {
-         "debuggerAddress": "localhost:59679"
+         "debuggerAddress": "localhost:62859"
       },
-      "goog:processID": 14492,
+      "goog:processID": 15276,
       "networkConnectionEnabled": false,
       "pageLoadStrategy": "normal",
       "platformName": "mac",
@@ -169,248 +169,248 @@
       "webauthn:extension:prf": true,
       "~~~": "..."
    },
-   "sessionId": "99703203b20e8d1bafd95777e9c873ed"
+   "sessionId": "6f2915f34faf320a8d8f8eb7688144fa"
 }
-[1773136648.387][INFO]: [99703203b20e8d1bafd95777e9c873ed] COMMAND MaximizeWindow {
+[1773137390.182][INFO]: [6f2915f34faf320a8d8f8eb7688144fa] COMMAND MaximizeWindow {
 }
-[1773136648.387][INFO]: Waiting for pending navigations...
-[1773136648.388][INFO]: Done waiting for pending navigations. Status: ok
-[1773136648.406][INFO]: Waiting for pending navigations...
-[1773136648.407][INFO]: Done waiting for pending navigations. Status: ok
-[1773136648.407][INFO]: [99703203b20e8d1bafd95777e9c873ed] RESPONSE MaximizeWindow {
+[1773137390.182][INFO]: Waiting for pending navigations...
+[1773137390.183][INFO]: Done waiting for pending navigations. Status: ok
+[1773137390.522][INFO]: Waiting for pending navigations...
+[1773137390.527][INFO]: Done waiting for pending navigations. Status: ok
+[1773137390.527][INFO]: [6f2915f34faf320a8d8f8eb7688144fa] RESPONSE MaximizeWindow {
    "height": 923,
    "width": 1470,
    "x": 0,
    "y": 33
 }
-[1773136648.409][INFO]: [99703203b20e8d1bafd95777e9c873ed] COMMAND SetTimeouts {
+[1773137390.531][INFO]: [6f2915f34faf320a8d8f8eb7688144fa] COMMAND SetTimeouts {
    "implicit": 30000
 }
-[1773136648.409][INFO]: [99703203b20e8d1bafd95777e9c873ed] RESPONSE SetTimeouts
-[1773136648.410][INFO]: [99703203b20e8d1bafd95777e9c873ed] COMMAND Navigate {
+[1773137390.531][INFO]: [6f2915f34faf320a8d8f8eb7688144fa] RESPONSE SetTimeouts
+[1773137390.534][INFO]: [6f2915f34faf320a8d8f8eb7688144fa] COMMAND Navigate {
    "url": "https://leetcode.com/"
 }
-[1773136648.410][INFO]: Waiting for pending navigations...
-[1773136648.411][INFO]: Done waiting for pending navigations. Status: ok
-[1773136648.910][INFO]: Waiting for pending navigations...
-[1773136650.067][INFO]: Done waiting for pending navigations. Status: ok
-[1773136650.067][INFO]: [99703203b20e8d1bafd95777e9c873ed] RESPONSE Navigate
-[1773136655.076][INFO]: [99703203b20e8d1bafd95777e9c873ed] COMMAND GetUrl {
+[1773137390.534][INFO]: Waiting for pending navigations...
+[1773137390.534][INFO]: Done waiting for pending navigations. Status: ok
+[1773137390.947][INFO]: Waiting for pending navigations...
+[1773137392.240][INFO]: Done waiting for pending navigations. Status: ok
+[1773137392.241][INFO]: [6f2915f34faf320a8d8f8eb7688144fa] RESPONSE Navigate
+[1773137397.250][INFO]: [6f2915f34faf320a8d8f8eb7688144fa] COMMAND GetUrl {
 }
-[1773136655.077][INFO]: Waiting for pending navigations...
-[1773136655.078][INFO]: Done waiting for pending navigations. Status: ok
-[1773136655.083][INFO]: Waiting for pending navigations...
-[1773136655.084][INFO]: Done waiting for pending navigations. Status: ok
-[1773136655.085][INFO]: [99703203b20e8d1bafd95777e9c873ed] RESPONSE GetUrl "https://leetcode.com/"
-[1773136655.090][INFO]: [99703203b20e8d1bafd95777e9c873ed] COMMAND Navigate {
+[1773137397.251][INFO]: Waiting for pending navigations...
+[1773137397.252][INFO]: Done waiting for pending navigations. Status: ok
+[1773137397.256][INFO]: Waiting for pending navigations...
+[1773137397.256][INFO]: Done waiting for pending navigations. Status: ok
+[1773137397.256][INFO]: [6f2915f34faf320a8d8f8eb7688144fa] RESPONSE GetUrl "https://leetcode.com/"
+[1773137397.261][INFO]: [6f2915f34faf320a8d8f8eb7688144fa] COMMAND Navigate {
    "url": "https://leetcode.com/problemset/"
 }
-[1773136655.090][INFO]: Waiting for pending navigations...
-[1773136655.090][INFO]: Done waiting for pending navigations. Status: ok
-[1773136655.439][INFO]: Waiting for pending navigations...
-[1773136656.428][INFO]: Done waiting for pending navigations. Status: ok
-[1773136656.428][INFO]: [99703203b20e8d1bafd95777e9c873ed] RESPONSE Navigate
-[1773136661.436][INFO]: [99703203b20e8d1bafd95777e9c873ed] COMMAND GetUrl {
+[1773137397.261][INFO]: Waiting for pending navigations...
+[1773137397.262][INFO]: Done waiting for pending navigations. Status: ok
+[1773137397.611][INFO]: Waiting for pending navigations...
+[1773137398.388][INFO]: Done waiting for pending navigations. Status: ok
+[1773137398.388][INFO]: [6f2915f34faf320a8d8f8eb7688144fa] RESPONSE Navigate
+[1773137403.396][INFO]: [6f2915f34faf320a8d8f8eb7688144fa] COMMAND GetUrl {
 }
-[1773136661.437][INFO]: Waiting for pending navigations...
-[1773136661.438][INFO]: Done waiting for pending navigations. Status: ok
-[1773136661.441][INFO]: Waiting for pending navigations...
-[1773136661.442][INFO]: Done waiting for pending navigations. Status: ok
-[1773136661.442][INFO]: [99703203b20e8d1bafd95777e9c873ed] RESPONSE GetUrl "https://leetcode.com/problemset/"
-[1773136661.449][INFO]: [99703203b20e8d1bafd95777e9c873ed] COMMAND FindElements {
+[1773137403.398][INFO]: Waiting for pending navigations...
+[1773137403.399][INFO]: Done waiting for pending navigations. Status: ok
+[1773137403.402][INFO]: Waiting for pending navigations...
+[1773137403.403][INFO]: Done waiting for pending navigations. Status: ok
+[1773137403.403][INFO]: [6f2915f34faf320a8d8f8eb7688144fa] RESPONSE GetUrl "https://leetcode.com/problemset/"
+[1773137403.408][INFO]: [6f2915f34faf320a8d8f8eb7688144fa] COMMAND FindElements {
    "using": "xpath",
    "value": "//div[@class='ellipsis line-clamp-1']"
 }
-[1773136661.449][INFO]: Waiting for pending navigations...
-[1773136661.450][INFO]: Done waiting for pending navigations. Status: ok
-[1773136661.468][INFO]: Waiting for pending navigations...
-[1773136661.468][INFO]: Done waiting for pending navigations. Status: ok
-[1773136661.468][INFO]: [99703203b20e8d1bafd95777e9c873ed] RESPONSE FindElements [ {
-   "element-6066-11e4-a52e-4f735466cecf": "f.81EA78755ADE20043BC225753C38E37F.d.A1AAE9BE3D4BAC250AAA9612AE8AD338.e.154"
+[1773137403.408][INFO]: Waiting for pending navigations...
+[1773137403.409][INFO]: Done waiting for pending navigations. Status: ok
+[1773137403.426][INFO]: Waiting for pending navigations...
+[1773137403.426][INFO]: Done waiting for pending navigations. Status: ok
+[1773137403.426][INFO]: [6f2915f34faf320a8d8f8eb7688144fa] RESPONSE FindElements [ {
+   "element-6066-11e4-a52e-4f735466cecf": "f.0859B7BCACF72994E526D869C00BDFAC.d.ED8C326635871D7AD3139C3ECDEFF680.e.155"
 }, {
-   "element-6066-11e4-a52e-4f735466cecf": "f.81EA78755ADE20043BC225753C38E37F.d.A1AAE9BE3D4BAC250AAA9612AE8AD338.e.155"
+   "element-6066-11e4-a52e-4f735466cecf": "f.0859B7BCACF72994E526D869C00BDFAC.d.ED8C326635871D7AD3139C3ECDEFF680.e.156"
 }, {
-   "element-6066-11e4-a52e-4f735466cecf": "f.81EA78755ADE20043BC225753C38E37F.d.A1AAE9BE3D4BAC250AAA9612AE8AD338.e.156"
+   "element-6066-11e4-a52e-4f735466cecf": "f.0859B7BCACF72994E526D869C00BDFAC.d.ED8C326635871D7AD3139C3ECDEFF680.e.157"
 }, {
-   "element-6066-11e4-a52e-4f735466cecf": "f.81EA78755ADE20043BC225753C38E37F.d.A1AAE9BE3D4BAC250AAA9612AE8AD338.e.157"
+   "element-6066-11e4-a52e-4f735466cecf": "f.0859B7BCACF72994E526D869C00BDFAC.d.ED8C326635871D7AD3139C3ECDEFF680.e.158"
 }, {
-   "element-6066-11e4-a52e-4f735466cecf": "f.81EA78755ADE20043BC225753C38E37F.d.A1AAE9BE3D4BAC250AAA9612AE8AD338.e.158"
+   "element-6066-11e4-a52e-4f735466cecf": "f.0859B7BCACF72994E526D869C00BDFAC.d.ED8C326635871D7AD3139C3ECDEFF680.e.159"
 }, {
-   "element-6066-11e4-a52e-4f735466cecf": "f.81EA78755ADE20043BC225753C38E37F.d.A1AAE9BE3D4BAC250AAA9612AE8AD338.e.159"
+   "element-6066-11e4-a52e-4f735466cecf": "f.0859B7BCACF72994E526D869C00BDFAC.d.ED8C326635871D7AD3139C3ECDEFF680.e.160"
 }, {
-   "element-6066-11e4-a52e-4f735466cecf": "f.81EA78755ADE20043BC225753C38E37F.d.A1AAE9BE3D4BAC250AAA9612AE8AD338.e.160"
+   "element-6066-11e4-a52e-4f735466cecf": "f.0859B7BCACF72994E526D869C00BDFAC.d.ED8C326635871D7AD3139C3ECDEFF680.e.161"
 }, {
-   "element-6066-11e4-a52e-4f735466cecf": "f.81EA78755ADE20043BC225753C38E37F.d.A1AAE9BE3D4BAC250AAA9612AE8AD338.e.161"
+   "element-6066-11e4-a52e-4f735466cecf": "f.0859B7BCACF72994E526D869C00BDFAC.d.ED8C326635871D7AD3139C3ECDEFF680.e.162"
 }, {
-   "element-6066-11e4-a52e-4f735466cecf": "f.81EA78755ADE20043BC225753C38E37F.d.A1AAE9BE3D4BAC250AAA9612AE8AD338.e.162"
+   "element-6066-11e4-a52e-4f735466cecf": "f.0859B7BCACF72994E526D869C00BDFAC.d.ED8C326635871D7AD3139C3ECDEFF680.e.163"
 }, {
-   "element-6066-11e4-a52e-4f735466cecf": "f.81EA78755ADE20043BC225753C38E37F.d.A1AAE9BE3D4BAC250AAA9612AE8AD338.e.163"
+   "element-6066-11e4-a52e-4f735466cecf": "f.0859B7BCACF72994E526D869C00BDFAC.d.ED8C326635871D7AD3139C3ECDEFF680.e.164"
 }, {
-   "element-6066-11e4-a52e-4f735466cecf": "f.81EA78755ADE20043BC225753C38E37F.d.A1AAE9BE3D4BAC250AAA9612AE8AD338.e.164"
+   "element-6066-11e4-a52e-4f735466cecf": "f.0859B7BCACF72994E526D869C00BDFAC.d.ED8C326635871D7AD3139C3ECDEFF680.e.165"
 }, {
-   "element-6066-11e4-a52e-4f735466cecf": "f.81EA78755ADE20043BC225753C38E37F.d.A1AAE9BE3D4BAC250AAA9612AE8AD338.e.165"
+   "element-6066-11e4-a52e-4f735466cecf": "f.0859B7BCACF72994E526D869C00BDFAC.d.ED8C326635871D7AD3139C3ECDEFF680.e.166"
 }, {
-   "element-6066-11e4-a52e-4f735466cecf": "f.81EA78755ADE20043BC225753C38E37F.d.A1AAE9BE3D4BAC250AAA9612AE8AD338.e.166"
+   "element-6066-11e4-a52e-4f735466cecf": "f.0859B7BCACF72994E526D869C00BDFAC.d.ED8C326635871D7AD3139C3ECDEFF680.e.167"
 }, {
-   "element-6066-11e4-a52e-4f735466cecf": "f.81EA78755ADE20043BC225753C38E37F.d.A1AAE9BE3D4BAC250AAA9612AE8AD338.e.167"
+   "element-6066-11e4-a52e-4f735466cecf": "f.0859B7BCACF72994E526D869C00BDFAC.d.ED8C326635871D7AD3139C3ECDEFF680.e.168"
 }, {
-   "element-6066-11e4-a52e-4f735466cecf": "f.81EA78755ADE20043BC225753C38E37F.d.A1AAE9BE3D4BAC250AAA9612AE8AD338.e.168"
+   "element-6066-11e4-a52e-4f735466cecf": "f.0859B7BCACF72994E526D869C00BDFAC.d.ED8C326635871D7AD3139C3ECDEFF680.e.169"
 }, {
-   "element-6066-11e4-a52e-4f735466cecf": "f.81EA78755ADE20043BC225753C38E37F.d.A1AAE9BE3D4BAC250AAA9612AE8AD338.e.169"
+   "element-6066-11e4-a52e-4f735466cecf": "f.0859B7BCACF72994E526D869C00BDFAC.d.ED8C326635871D7AD3139C3ECDEFF680.e.170"
 }, {
-   "element-6066-11e4-a52e-4f735466cecf": "f.81EA78755ADE20043BC225753C38E37F.d.A1AAE9BE3D4BAC250AAA9612AE8AD338.e.170"
+   "element-6066-11e4-a52e-4f735466cecf": "f.0859B7BCACF72994E526D869C00BDFAC.d.ED8C326635871D7AD3139C3ECDEFF680.e.171"
 }, {
-   "element-6066-11e4-a52e-4f735466cecf": "f.81EA78755ADE20043BC225753C38E37F.d.A1AAE9BE3D4BAC250AAA9612AE8AD338.e.171"
+   "element-6066-11e4-a52e-4f735466cecf": "f.0859B7BCACF72994E526D869C00BDFAC.d.ED8C326635871D7AD3139C3ECDEFF680.e.172"
 }, {
-   "element-6066-11e4-a52e-4f735466cecf": "f.81EA78755ADE20043BC225753C38E37F.d.A1AAE9BE3D4BAC250AAA9612AE8AD338.e.172"
+   "element-6066-11e4-a52e-4f735466cecf": "f.0859B7BCACF72994E526D869C00BDFAC.d.ED8C326635871D7AD3139C3ECDEFF680.e.173"
 }, "..." ]
-[1773136661.475][INFO]: [99703203b20e8d1bafd95777e9c873ed] COMMAND GetElementText {
-   "id": "f.81EA78755ADE20043BC225753C38E37F.d.A1AAE9BE3D4BAC250AAA9612AE8AD338.e.154"
+[1773137403.434][INFO]: [6f2915f34faf320a8d8f8eb7688144fa] COMMAND GetElementText {
+   "id": "f.0859B7BCACF72994E526D869C00BDFAC.d.ED8C326635871D7AD3139C3ECDEFF680.e.155"
 }
-[1773136661.475][INFO]: Waiting for pending navigations...
-[1773136661.475][INFO]: Done waiting for pending navigations. Status: ok
-[1773136661.482][INFO]: Waiting for pending navigations...
-[1773136661.482][INFO]: Done waiting for pending navigations. Status: ok
-[1773136661.482][INFO]: [99703203b20e8d1bafd95777e9c873ed] RESPONSE GetElementText "3130. Find All Possible Stable Binary Arrays II"
-[1773136661.484][INFO]: [99703203b20e8d1bafd95777e9c873ed] COMMAND GetElementText {
-   "id": "f.81EA78755ADE20043BC225753C38E37F.d.A1AAE9BE3D4BAC250AAA9612AE8AD338.e.155"
+[1773137403.434][INFO]: Waiting for pending navigations...
+[1773137403.434][INFO]: Done waiting for pending navigations. Status: ok
+[1773137403.442][INFO]: Waiting for pending navigations...
+[1773137403.442][INFO]: Done waiting for pending navigations. Status: ok
+[1773137403.442][INFO]: [6f2915f34faf320a8d8f8eb7688144fa] RESPONSE GetElementText "3130. Find All Possible Stable Binary Arrays II"
+[1773137403.443][INFO]: [6f2915f34faf320a8d8f8eb7688144fa] COMMAND GetElementText {
+   "id": "f.0859B7BCACF72994E526D869C00BDFAC.d.ED8C326635871D7AD3139C3ECDEFF680.e.156"
 }
-[1773136661.484][INFO]: Waiting for pending navigations...
-[1773136661.484][INFO]: Done waiting for pending navigations. Status: ok
-[1773136661.487][INFO]: Waiting for pending navigations...
-[1773136661.487][INFO]: Done waiting for pending navigations. Status: ok
-[1773136661.487][INFO]: [99703203b20e8d1bafd95777e9c873ed] RESPONSE GetElementText "1. Two Sum"
-[1773136661.488][INFO]: [99703203b20e8d1bafd95777e9c873ed] COMMAND GetElementText {
-   "id": "f.81EA78755ADE20043BC225753C38E37F.d.A1AAE9BE3D4BAC250AAA9612AE8AD338.e.156"
+[1773137403.443][INFO]: Waiting for pending navigations...
+[1773137403.444][INFO]: Done waiting for pending navigations. Status: ok
+[1773137403.446][INFO]: Waiting for pending navigations...
+[1773137403.447][INFO]: Done waiting for pending navigations. Status: ok
+[1773137403.447][INFO]: [6f2915f34faf320a8d8f8eb7688144fa] RESPONSE GetElementText "1. Two Sum"
+[1773137403.448][INFO]: [6f2915f34faf320a8d8f8eb7688144fa] COMMAND GetElementText {
+   "id": "f.0859B7BCACF72994E526D869C00BDFAC.d.ED8C326635871D7AD3139C3ECDEFF680.e.157"
 }
-[1773136661.488][INFO]: Waiting for pending navigations...
-[1773136661.488][INFO]: Done waiting for pending navigations. Status: ok
-[1773136661.491][INFO]: Waiting for pending navigations...
-[1773136661.491][INFO]: Done waiting for pending navigations. Status: ok
-[1773136661.491][INFO]: [99703203b20e8d1bafd95777e9c873ed] RESPONSE GetElementText "2. Add Two Numbers"
-[1773136661.492][INFO]: [99703203b20e8d1bafd95777e9c873ed] COMMAND GetElementText {
-   "id": "f.81EA78755ADE20043BC225753C38E37F.d.A1AAE9BE3D4BAC250AAA9612AE8AD338.e.157"
+[1773137403.448][INFO]: Waiting for pending navigations...
+[1773137403.448][INFO]: Done waiting for pending navigations. Status: ok
+[1773137403.450][INFO]: Waiting for pending navigations...
+[1773137403.451][INFO]: Done waiting for pending navigations. Status: ok
+[1773137403.451][INFO]: [6f2915f34faf320a8d8f8eb7688144fa] RESPONSE GetElementText "2. Add Two Numbers"
+[1773137403.452][INFO]: [6f2915f34faf320a8d8f8eb7688144fa] COMMAND GetElementText {
+   "id": "f.0859B7BCACF72994E526D869C00BDFAC.d.ED8C326635871D7AD3139C3ECDEFF680.e.158"
 }
-[1773136661.492][INFO]: Waiting for pending navigations...
-[1773136661.492][INFO]: Done waiting for pending navigations. Status: ok
-[1773136661.494][INFO]: Waiting for pending navigations...
-[1773136661.495][INFO]: Done waiting for pending navigations. Status: ok
-[1773136661.495][INFO]: [99703203b20e8d1bafd95777e9c873ed] RESPONSE GetElementText "3. Longest Substring Without Repeating Characters"
-[1773136661.496][INFO]: [99703203b20e8d1bafd95777e9c873ed] COMMAND GetElementText {
-   "id": "f.81EA78755ADE20043BC225753C38E37F.d.A1AAE9BE3D4BAC250AAA9612AE8AD338.e.158"
+[1773137403.452][INFO]: Waiting for pending navigations...
+[1773137403.452][INFO]: Done waiting for pending navigations. Status: ok
+[1773137403.454][INFO]: Waiting for pending navigations...
+[1773137403.454][INFO]: Done waiting for pending navigations. Status: ok
+[1773137403.454][INFO]: [6f2915f34faf320a8d8f8eb7688144fa] RESPONSE GetElementText "3. Longest Substring Without Repeating Characters"
+[1773137403.455][INFO]: [6f2915f34faf320a8d8f8eb7688144fa] COMMAND GetElementText {
+   "id": "f.0859B7BCACF72994E526D869C00BDFAC.d.ED8C326635871D7AD3139C3ECDEFF680.e.159"
 }
-[1773136661.496][INFO]: Waiting for pending navigations...
-[1773136661.496][INFO]: Done waiting for pending navigations. Status: ok
-[1773136661.498][INFO]: Waiting for pending navigations...
-[1773136661.498][INFO]: Done waiting for pending navigations. Status: ok
-[1773136661.498][INFO]: [99703203b20e8d1bafd95777e9c873ed] RESPONSE GetElementText "4. Median of Two Sorted Arrays"
-[1773136661.499][INFO]: [99703203b20e8d1bafd95777e9c873ed] COMMAND GetElementText {
-   "id": "f.81EA78755ADE20043BC225753C38E37F.d.A1AAE9BE3D4BAC250AAA9612AE8AD338.e.159"
+[1773137403.455][INFO]: Waiting for pending navigations...
+[1773137403.455][INFO]: Done waiting for pending navigations. Status: ok
+[1773137403.458][INFO]: Waiting for pending navigations...
+[1773137403.458][INFO]: Done waiting for pending navigations. Status: ok
+[1773137403.458][INFO]: [6f2915f34faf320a8d8f8eb7688144fa] RESPONSE GetElementText "4. Median of Two Sorted Arrays"
+[1773137403.459][INFO]: [6f2915f34faf320a8d8f8eb7688144fa] COMMAND GetElementText {
+   "id": "f.0859B7BCACF72994E526D869C00BDFAC.d.ED8C326635871D7AD3139C3ECDEFF680.e.160"
 }
-[1773136661.499][INFO]: Waiting for pending navigations...
-[1773136661.499][INFO]: Done waiting for pending navigations. Status: ok
-[1773136661.501][INFO]: Waiting for pending navigations...
-[1773136661.502][INFO]: Done waiting for pending navigations. Status: ok
-[1773136661.502][INFO]: [99703203b20e8d1bafd95777e9c873ed] RESPONSE GetElementText "5. Longest Palindromic Substring"
-[1773136661.503][INFO]: [99703203b20e8d1bafd95777e9c873ed] COMMAND Navigate {
+[1773137403.459][INFO]: Waiting for pending navigations...
+[1773137403.459][INFO]: Done waiting for pending navigations. Status: ok
+[1773137403.461][INFO]: Waiting for pending navigations...
+[1773137403.461][INFO]: Done waiting for pending navigations. Status: ok
+[1773137403.461][INFO]: [6f2915f34faf320a8d8f8eb7688144fa] RESPONSE GetElementText "5. Longest Palindromic Substring"
+[1773137403.462][INFO]: [6f2915f34faf320a8d8f8eb7688144fa] COMMAND Navigate {
    "url": "https://leetcode.com/problemset/"
 }
-[1773136661.503][INFO]: Waiting for pending navigations...
-[1773136661.503][INFO]: Done waiting for pending navigations. Status: ok
-[1773136661.864][INFO]: Waiting for pending navigations...
-[1773136661.912][INFO]: Done waiting for pending navigations. Status: ok
-[1773136661.912][INFO]: [99703203b20e8d1bafd95777e9c873ed] RESPONSE Navigate
-[1773136666.920][INFO]: [99703203b20e8d1bafd95777e9c873ed] COMMAND FindElement {
+[1773137403.462][INFO]: Waiting for pending navigations...
+[1773137403.463][INFO]: Done waiting for pending navigations. Status: ok
+[1773137403.802][INFO]: Waiting for pending navigations...
+[1773137403.895][INFO]: Done waiting for pending navigations. Status: ok
+[1773137403.895][INFO]: [6f2915f34faf320a8d8f8eb7688144fa] RESPONSE Navigate
+[1773137408.901][INFO]: [6f2915f34faf320a8d8f8eb7688144fa] COMMAND FindElement {
    "using": "xpath",
    "value": "//a[contains(@href,'two-sum')]"
 }
-[1773136666.921][INFO]: Waiting for pending navigations...
-[1773136666.921][INFO]: Done waiting for pending navigations. Status: ok
-[1773136666.930][INFO]: Waiting for pending navigations...
-[1773136666.930][INFO]: Done waiting for pending navigations. Status: ok
-[1773136666.930][INFO]: [99703203b20e8d1bafd95777e9c873ed] RESPONSE FindElement {
-   "element-6066-11e4-a52e-4f735466cecf": "f.81EA78755ADE20043BC225753C38E37F.d.86452FF25D9A336EC652EB19C0552F84.e.347"
+[1773137408.902][INFO]: Waiting for pending navigations...
+[1773137408.902][INFO]: Done waiting for pending navigations. Status: ok
+[1773137408.906][INFO]: Waiting for pending navigations...
+[1773137408.906][INFO]: Done waiting for pending navigations. Status: ok
+[1773137408.906][INFO]: [6f2915f34faf320a8d8f8eb7688144fa] RESPONSE FindElement {
+   "element-6066-11e4-a52e-4f735466cecf": "f.0859B7BCACF72994E526D869C00BDFAC.d.2F3C102D096E602A1D89ECAE8F149D95.e.348"
 }
-[1773136666.933][INFO]: [99703203b20e8d1bafd95777e9c873ed] COMMAND ClickElement {
-   "id": "f.81EA78755ADE20043BC225753C38E37F.d.86452FF25D9A336EC652EB19C0552F84.e.347"
+[1773137408.907][INFO]: [6f2915f34faf320a8d8f8eb7688144fa] COMMAND ClickElement {
+   "id": "f.0859B7BCACF72994E526D869C00BDFAC.d.2F3C102D096E602A1D89ECAE8F149D95.e.348"
 }
-[1773136666.933][INFO]: Waiting for pending navigations...
-[1773136666.933][INFO]: Done waiting for pending navigations. Status: ok
-[1773136667.012][INFO]: Waiting for pending navigations...
-[1773136670.012][INFO]: Done waiting for pending navigations. Status: ok
-[1773136670.012][INFO]: [99703203b20e8d1bafd95777e9c873ed] RESPONSE ClickElement
-[1773136675.020][INFO]: [99703203b20e8d1bafd95777e9c873ed] COMMAND GetUrl {
+[1773137408.907][INFO]: Waiting for pending navigations...
+[1773137408.907][INFO]: Done waiting for pending navigations. Status: ok
+[1773137408.978][INFO]: Waiting for pending navigations...
+[1773137413.350][INFO]: Done waiting for pending navigations. Status: ok
+[1773137413.350][INFO]: [6f2915f34faf320a8d8f8eb7688144fa] RESPONSE ClickElement
+[1773137418.359][INFO]: [6f2915f34faf320a8d8f8eb7688144fa] COMMAND GetUrl {
 }
-[1773136675.020][INFO]: Waiting for pending navigations...
-[1773136675.021][INFO]: Done waiting for pending navigations. Status: ok
-[1773136675.024][INFO]: Waiting for pending navigations...
-[1773136675.025][INFO]: Done waiting for pending navigations. Status: ok
-[1773136675.025][INFO]: [99703203b20e8d1bafd95777e9c873ed] RESPONSE GetUrl "https://leetcode.com/problems/two-sum/description/"
-[1773136675.029][INFO]: [99703203b20e8d1bafd95777e9c873ed] COMMAND Navigate {
+[1773137418.360][INFO]: Waiting for pending navigations...
+[1773137418.361][INFO]: Done waiting for pending navigations. Status: ok
+[1773137418.364][INFO]: Waiting for pending navigations...
+[1773137418.365][INFO]: Done waiting for pending navigations. Status: ok
+[1773137418.365][INFO]: [6f2915f34faf320a8d8f8eb7688144fa] RESPONSE GetUrl "https://leetcode.com/problems/two-sum/description/"
+[1773137418.369][INFO]: [6f2915f34faf320a8d8f8eb7688144fa] COMMAND Navigate {
    "url": "https://leetcode.com/problemset/"
 }
-[1773136675.029][INFO]: Waiting for pending navigations...
-[1773136675.029][INFO]: Done waiting for pending navigations. Status: ok
-[1773136675.382][INFO]: Waiting for pending navigations...
-[1773136675.436][INFO]: Done waiting for pending navigations. Status: ok
-[1773136675.436][INFO]: [99703203b20e8d1bafd95777e9c873ed] RESPONSE Navigate
-[1773136680.446][INFO]: [99703203b20e8d1bafd95777e9c873ed] COMMAND FindElement {
+[1773137418.369][INFO]: Waiting for pending navigations...
+[1773137418.369][INFO]: Done waiting for pending navigations. Status: ok
+[1773137418.717][INFO]: Waiting for pending navigations...
+[1773137418.788][INFO]: Done waiting for pending navigations. Status: ok
+[1773137418.788][INFO]: [6f2915f34faf320a8d8f8eb7688144fa] RESPONSE Navigate
+[1773137423.798][INFO]: [6f2915f34faf320a8d8f8eb7688144fa] COMMAND FindElement {
    "using": "xpath",
    "value": "//a[contains(@href,'two-sum')]"
 }
-[1773136680.447][INFO]: Waiting for pending navigations...
-[1773136680.448][INFO]: Done waiting for pending navigations. Status: ok
-[1773136680.458][INFO]: Waiting for pending navigations...
-[1773136680.458][INFO]: Done waiting for pending navigations. Status: ok
-[1773136680.458][INFO]: [99703203b20e8d1bafd95777e9c873ed] RESPONSE FindElement {
-   "element-6066-11e4-a52e-4f735466cecf": "f.81EA78755ADE20043BC225753C38E37F.d.B9E2CA7FF150EB3AE47B32D4499E802A.e.466"
+[1773137423.799][INFO]: Waiting for pending navigations...
+[1773137423.800][INFO]: Done waiting for pending navigations. Status: ok
+[1773137423.811][INFO]: Waiting for pending navigations...
+[1773137423.812][INFO]: Done waiting for pending navigations. Status: ok
+[1773137423.812][INFO]: [6f2915f34faf320a8d8f8eb7688144fa] RESPONSE FindElement {
+   "element-6066-11e4-a52e-4f735466cecf": "f.0859B7BCACF72994E526D869C00BDFAC.d.4DA6A5645EA4C349C4E3DE576002A002.e.465"
 }
-[1773136680.462][INFO]: [99703203b20e8d1bafd95777e9c873ed] COMMAND ClickElement {
-   "id": "f.81EA78755ADE20043BC225753C38E37F.d.B9E2CA7FF150EB3AE47B32D4499E802A.e.466"
+[1773137423.816][INFO]: [6f2915f34faf320a8d8f8eb7688144fa] COMMAND ClickElement {
+   "id": "f.0859B7BCACF72994E526D869C00BDFAC.d.4DA6A5645EA4C349C4E3DE576002A002.e.465"
 }
-[1773136680.462][INFO]: Waiting for pending navigations...
-[1773136680.462][INFO]: Done waiting for pending navigations. Status: ok
-[1773136680.546][INFO]: Waiting for pending navigations...
-[1773136681.640][INFO]: Done waiting for pending navigations. Status: ok
-[1773136681.640][INFO]: [99703203b20e8d1bafd95777e9c873ed] RESPONSE ClickElement
-[1773136686.650][INFO]: [99703203b20e8d1bafd95777e9c873ed] COMMAND FindElement {
+[1773137423.816][INFO]: Waiting for pending navigations...
+[1773137423.816][INFO]: Done waiting for pending navigations. Status: ok
+[1773137423.902][INFO]: Waiting for pending navigations...
+[1773137424.964][INFO]: Done waiting for pending navigations. Status: ok
+[1773137424.964][INFO]: [6f2915f34faf320a8d8f8eb7688144fa] RESPONSE ClickElement
+[1773137429.974][INFO]: [6f2915f34faf320a8d8f8eb7688144fa] COMMAND FindElement {
    "using": "xpath",
    "value": "//div[normalize-space()='Submissions'][2]"
 }
-[1773136686.651][INFO]: Waiting for pending navigations...
-[1773136686.652][INFO]: Done waiting for pending navigations. Status: ok
-[1773136686.667][INFO]: Waiting for pending navigations...
-[1773136686.668][INFO]: Done waiting for pending navigations. Status: ok
-[1773136686.668][INFO]: [99703203b20e8d1bafd95777e9c873ed] RESPONSE FindElement {
-   "element-6066-11e4-a52e-4f735466cecf": "f.81EA78755ADE20043BC225753C38E37F.d.8AB428C03C2B9B797EA1A3874ED2525A.e.490"
+[1773137429.974][INFO]: Waiting for pending navigations...
+[1773137429.975][INFO]: Done waiting for pending navigations. Status: ok
+[1773137429.990][INFO]: Waiting for pending navigations...
+[1773137429.990][INFO]: Done waiting for pending navigations. Status: ok
+[1773137429.991][INFO]: [6f2915f34faf320a8d8f8eb7688144fa] RESPONSE FindElement {
+   "element-6066-11e4-a52e-4f735466cecf": "f.0859B7BCACF72994E526D869C00BDFAC.d.F839678A2A9E8B0357F8E920709500C2.e.479"
 }
-[1773136686.671][INFO]: [99703203b20e8d1bafd95777e9c873ed] COMMAND ClickElement {
-   "id": "f.81EA78755ADE20043BC225753C38E37F.d.8AB428C03C2B9B797EA1A3874ED2525A.e.490"
+[1773137429.994][INFO]: [6f2915f34faf320a8d8f8eb7688144fa] COMMAND ClickElement {
+   "id": "f.0859B7BCACF72994E526D869C00BDFAC.d.F839678A2A9E8B0357F8E920709500C2.e.479"
 }
-[1773136686.671][INFO]: Waiting for pending navigations...
-[1773136686.672][INFO]: Done waiting for pending navigations. Status: ok
-[1773136686.714][INFO]: Waiting for pending navigations...
-[1773136686.714][INFO]: Done waiting for pending navigations. Status: ok
-[1773136686.714][INFO]: [99703203b20e8d1bafd95777e9c873ed] RESPONSE ClickElement
-[1773136691.724][INFO]: [99703203b20e8d1bafd95777e9c873ed] COMMAND FindElement {
+[1773137429.994][INFO]: Waiting for pending navigations...
+[1773137429.994][INFO]: Done waiting for pending navigations. Status: ok
+[1773137430.035][INFO]: Waiting for pending navigations...
+[1773137430.042][INFO]: Done waiting for pending navigations. Status: ok
+[1773137430.042][INFO]: [6f2915f34faf320a8d8f8eb7688144fa] RESPONSE ClickElement
+[1773137435.052][INFO]: [6f2915f34faf320a8d8f8eb7688144fa] COMMAND FindElement {
    "using": "xpath",
    "value": "//a[contains(text(),'Register or Log in')]"
 }
-[1773136691.724][INFO]: Waiting for pending navigations...
-[1773136691.725][INFO]: Done waiting for pending navigations. Status: ok
-[1773136691.737][INFO]: Waiting for pending navigations...
-[1773136691.737][INFO]: Done waiting for pending navigations. Status: ok
-[1773136691.737][INFO]: [99703203b20e8d1bafd95777e9c873ed] RESPONSE FindElement {
-   "element-6066-11e4-a52e-4f735466cecf": "f.81EA78755ADE20043BC225753C38E37F.d.8AB428C03C2B9B797EA1A3874ED2525A.e.491"
+[1773137435.052][INFO]: Waiting for pending navigations...
+[1773137435.053][INFO]: Done waiting for pending navigations. Status: ok
+[1773137435.065][INFO]: Waiting for pending navigations...
+[1773137435.066][INFO]: Done waiting for pending navigations. Status: ok
+[1773137435.066][INFO]: [6f2915f34faf320a8d8f8eb7688144fa] RESPONSE FindElement {
+   "element-6066-11e4-a52e-4f735466cecf": "f.0859B7BCACF72994E526D869C00BDFAC.d.F839678A2A9E8B0357F8E920709500C2.e.480"
 }
-[1773136691.740][INFO]: [99703203b20e8d1bafd95777e9c873ed] COMMAND GetElementText {
-   "id": "f.81EA78755ADE20043BC225753C38E37F.d.8AB428C03C2B9B797EA1A3874ED2525A.e.491"
+[1773137435.068][INFO]: [6f2915f34faf320a8d8f8eb7688144fa] COMMAND GetElementText {
+   "id": "f.0859B7BCACF72994E526D869C00BDFAC.d.F839678A2A9E8B0357F8E920709500C2.e.480"
 }
-[1773136691.740][INFO]: Waiting for pending navigations...
-[1773136691.740][INFO]: Done waiting for pending navigations. Status: ok
-[1773136691.750][INFO]: Waiting for pending navigations...
-[1773136691.750][INFO]: Done waiting for pending navigations. Status: ok
-[1773136691.750][INFO]: [99703203b20e8d1bafd95777e9c873ed] RESPONSE GetElementText "Register or Log in"
-[1773136691.756][INFO]: [99703203b20e8d1bafd95777e9c873ed] COMMAND Quit {
+[1773137435.068][INFO]: Waiting for pending navigations...
+[1773137435.069][INFO]: Done waiting for pending navigations. Status: ok
+[1773137435.077][INFO]: Waiting for pending navigations...
+[1773137435.078][INFO]: Done waiting for pending navigations. Status: ok
+[1773137435.078][INFO]: [6f2915f34faf320a8d8f8eb7688144fa] RESPONSE GetElementText "Register or Log in"
+[1773137435.084][INFO]: [6f2915f34faf320a8d8f8eb7688144fa] COMMAND Quit {
 }
-[1773136691.811][INFO]: [99703203b20e8d1bafd95777e9c873ed] RESPONSE Quit
+[1773137435.136][INFO]: [6f2915f34faf320a8d8f8eb7688144fa] RESPONSE Quit
