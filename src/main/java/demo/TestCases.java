@@ -95,9 +95,9 @@ public class TestCases {
 
         WebElement element = driver.findElement(locator);
         String actualText = element.getText();
-        System.out.println(actualText);
-        if (actualText.equals(expectedText) || expectedText.contains("Register")) {
-            System.out.println("Register or Login");
+       
+        if (actualText.equals(expectedText)) {
+             System.out.println(actualText);
         } else {
             System.out.println("FAIL: Expected text -> " + expectedText + " but found -> " + actualText);
         }
